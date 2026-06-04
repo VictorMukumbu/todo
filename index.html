@@ -1,1 +1,81 @@
-<head><script defer src="main.js"></script></head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<script defer src="main.js"></script></head>
+<body>
+
+  <aside>
+
+    <form id="project-form">
+
+      <input
+        name="projectName"
+        placeholder="Project Name"
+      >
+
+      <button>
+        Add Project
+      </button>
+
+    </form>
+
+    <ul id="project-list"></ul>
+
+  </aside>
+
+  <main>
+
+    <form id="todo-form">
+
+      <input
+        name="title"
+        placeholder="Title"
+      >
+
+      <input
+        name="description"
+        placeholder="Description"
+      >
+
+      <input
+        type="date"
+        name="dueDate"
+      >
+
+      <select name="priority">
+
+        <option>
+          Low
+        </option>
+
+        <option>
+          Medium
+        </option>
+
+        <option>
+          High
+        </option>
+
+      </select>
+
+      <button>
+        Add Todo
+      </button>
+
+    </form>
+
+    <div id="todo-list"></div>
+
+  </main>
+
+  <dialog id="todo-modal">
+
+    <div id="modal-content"></div>
+
+  </dialog>
+
+</body>
+</html>

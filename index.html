@@ -72,10 +72,44 @@
   </main>
 
   <dialog id="todo-modal">
+    <button id="close-modal">✕</button>
 
     <div id="modal-content"></div>
-
   </dialog>
+
+  <dialog id="edit-modal">
+
+      <form id="edit-form">
+
+        <input name="title" placeholder="Title" >
+
+        <input name="description" placeholder="Description">
+
+        <input type="date" name="dueDate">
+
+        <select name="priority">
+
+          <option value="low">
+            Low
+          </option>
+
+          <option value="medium">
+            Medium
+          </option>
+
+          <option value="high">
+            High
+          </option>
+
+        </select>
+
+        <button type="submit">
+          Save Changes
+        </button>
+
+      </form>
+
+    </dialog>
 
 </body>
 </html>
